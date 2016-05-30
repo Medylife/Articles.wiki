@@ -14,7 +14,7 @@ Welcome to the  Medylife Articles wiki!
 
 <b>Understanding your problem:</b>
 
-<p align="justify">Whatever be the syndromes, all have its origins in sensitivity to sunlight deficiency resulting from short days of winter that interrupts the circadian rhythm. The level of winter depression and sensitivity mainly originates from various factors like your geographical location, genetics and distinctive brain chemistry.</p><br>
+<p align="justify">Whatever be the syndromes, all have its origins in sensitivity to <a href="https://www.medylife.com/blog/beauty/the-right-sunscreen-lotion-to-protect-your-skin">sunlight</a> deficiency resulting from short days of winter that interrupts the circadian rhythm. The level of winter depression and sensitivity mainly originates from various factors like your geographical location, genetics and distinctive brain chemistry.</p><br>
 
 <b>What happens with SAD?</b>
 
